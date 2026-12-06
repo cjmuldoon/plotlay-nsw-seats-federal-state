@@ -13,7 +13,7 @@ const [fmt, only] = process.argv.slice(2);
 const { chromium } = await import(pathToFileURL(path.join(PL, 'node_modules/playwright/index.mjs')).href);
 const CHROME = `${process.env.HOME}/Library/Caches/ms-playwright/chromium-1208/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing`;
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
-const NSW = [[-37.55, 140.95], [-28.15, 153.65]], SYD = [[-34.12, 150.62], [-33.56, 151.36]];
+const NSW = [[-37.55, 140.95], [-28.15, 153.65]], SYD = [[-34.12, 150.62], [-33.56, 151.36]], SYDI = [[-34.10, 150.70], [-33.58, 151.34]];
 const OUT = `${B}/v2`; fs.mkdirSync(OUT, { recursive: true });
 const pins = fs.existsSync(`${OUT}/pins.json`) ? JSON.parse(fs.readFileSync(`${OUT}/pins.json`, 'utf8')) : {};
 const legends = fs.existsSync(`${OUT}/legends.json`) ? JSON.parse(fs.readFileSync(`${OUT}/legends.json`, 'utf8')) : {};
@@ -131,10 +131,16 @@ try {
         for (const y of [2013, 2016, 2019, 2022, 2025]) await still(`fedsyd${y}`, fed, y, SYD, y === 2022 ? ['Fowler', 'Mackellar', 'North Sydney', 'Wentworth'] : y === 2025 ? ['Bradfield'] : y === 2019 ? ['Warringah'] : [], { changes: true });
         for (const y of [2015, 2019, 2023]) await still(`nsw${y}`, nsw, y, NSW, [], { changes: true });
         // side by side halves: the federal seats at 2025 and the state seats at 2023, each framed for half the picture
-        const [hw, hh] = fmt === '1x1' ? [720, 360] : [640, 720];
+        // (16x9: a tall half, framed east so the Tasman Sea holds the Sydney inset; 1x1: a cell of a 2x2 grid)
+        const [hw, hh] = fmt === '1x1' ? [640, 502] : [640, 720], HB = fmt === '1x1' ? NSW : [[-38.6, 140.9], [-28.1, 158.6]];
         await pg.setViewportSize({ width: hw, height: hh }); await pg.evaluate(() => { window.dispatchEvent(new Event('resize')); window.mapOverlayApp.ctx.map.invalidateSize(); }); await pause(1500);
-        await still('halffed2025', fed, 2025, NSW);
-        await still('halfnsw2023', nsw, 2023, NSW);
+        await still('halffed2025', fed, 2025, HB);
+        await still('halfnsw2023', nsw, 2023, HB);
+        // Sydney insets for the halves: the same square, the same bounds, so both open at the same zoom (the city's
+        // independents are specks at the scale of the state)
+        await pg.setViewportSize({ width: 720, height: 720 }); await pg.evaluate(() => { window.dispatchEvent(new Event('resize')); window.mapOverlayApp.ctx.map.invalidateSize(); }); await pause(1500);
+        await still('insetfed2025', fed, 2025, SYDI);
+        await still('insetnsw2023', nsw, 2023, SYDI);
         await pg.setViewportSize({ width: vw, height: vh }); await pg.evaluate(() => { window.dispatchEvent(new Event('resize')); window.mapOverlayApp.ctx.map.invalidateSize(); }); await pause(1500);
         fs.writeFileSync(`${OUT}/pins.json`, JSON.stringify(pins, null, 1));
         fs.writeFileSync(`${OUT}/legends.json`, JSON.stringify(legends, null, 1));
