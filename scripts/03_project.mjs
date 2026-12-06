@@ -29,15 +29,16 @@ for (const [layer, date] of [[FED, '2025'], [ST, '2023']]) {
     say('style ' + layer, await L.call(pid, 'style_data_layer', { layer, by: `data:${ds.id}:party_group`, colours: 'party', shade_by: `data:${ds.id}:margin`, shade_mode: 'bands', changed_hands: true, date }));
 }
 say('timeline', await L.call(pid, 'seats_over_time', { action: 'timeline', layers: [FED, ST], date: '2025-05-03', show: 'side' }));
-// the seats won by independents at each election, from the joined results as declared
-const N = JSON.parse(fs.readFileSync(path.join(B, 'numbers.json'), 'utf8'));
-const rows = [...N.fed.map((e) => ({ when: N.dates.fed[e.year], y: +e.year, label: `Federal ${e.year}`, fed: e.party.Independent || 0, st: '' })),
-    ...N.nsw.map((e) => ({ when: N.dates.nsw[e.year], y: +e.year + (e.year === '2019' ? -0.1 : 0), label: `State ${e.year}`, fed: '', st: e.party.Independent || 0 }))].sort((a, b) => a.y - b.y);
-const CR = 'Results: Australian Electoral Commission; NSW Electoral Commission (CC BY 4.0)';
-await L.call(pid, 'add_table', { name: 'Seats won by independents', csv: ['election,Federal,State', ...rows.map((r) => `${r.label},${r.fed},${r.st}`)].join('\n'), source: CR });
+// independents in NSW's federal and state seats at the end of each year, 1901 to 2025 (data/nsw_independents_by_year.csv,
+// from the results archive: members recorded as "Independent", each house as its latest general election left it)
+const CR = 'Results: AEC; NSW Electoral Commission (CC BY 4.0); Parliament of Australia, Parliamentary Handbook; Wikipedia (CC BY-SA 4.0)';
+const csv = fs.readFileSync(path.join(B, 'data/nsw_independents_by_year.csv'), 'utf8');
+await L.call(pid, 'add_table', { name: 'NSW independents by year', csv, source: CR });
+const tb = L.get(pid).tables.at(-1);
 const chart = async (a) => { await L.call(pid, 'make_chart', a); return L.get(pid).charts.at(-1); };
-const ic = { source: 'Seats won by independents', type: 'bar', x: 'election', y: ['Federal', 'State'], title: 'Independents: 4 NSW seats, then 15', subtitle: 'NSW seats won by independents at each federal and state election, as declared', credit: CR };
-const c16 = await chart({ ...ic, size: '16:9' }), c1 = await chart({ ...ic, size: '1:1', title: 'Independents: 4 seats, then 15' });
+const ic = { source: 'NSW independents by year', type: 'column', x: 'year', y: ['federal', 'state'], stack: 'stacked', values: false, yMin: 0,
+    title: '15 NSW independents: the most since 1904', subtitle: 'Members sitting as independents in NSW\u2019s federal and state seats at the end of each year', credit: CR };
+const c16 = await chart({ ...ic, size: '16:9' }), c1 = await chart({ ...ic, size: '1:1', title: '15 independents: most since 1904' });
 fs.mkdirSync(path.join(B, 'charts'), { recursive: true });
 for (const [c, f] of [[c16, '16x9'], [c1, '1x1']]) { const r = await L.exportPng(pid, c.id); fs.writeFileSync(path.join(B, `charts/independents_${f}.png`), r.bytes); }
 const q = L.get(pid); q.view = { center: [-33.85, 151.0], zoom: 9 };
