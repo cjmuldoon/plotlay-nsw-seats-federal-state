@@ -1,0 +1,603 @@
+{
+ "dates": {
+  "fed": {
+   "2010": "21 August 2010",
+   "2013": "7 September 2013",
+   "2016": "2 July 2016",
+   "2019": "18 May 2019",
+   "2022": "21 May 2022",
+   "2025": "3 May 2025"
+  },
+  "nsw": {
+   "2015": "28 March 2015",
+   "2019": "23 March 2019",
+   "2023": "25 March 2023"
+  }
+ },
+ "fed": [
+  {
+   "year": "2010",
+   "seats": 48,
+   "party": {
+    "Labor": 26,
+    "Liberal": 16,
+    "Nationals": 4,
+    "Independent": 2
+   },
+   "marginal_lt6": 17,
+   "fairly_safe_6_10": 8,
+   "safe_ge10": 23,
+   "median_margin": 9.205,
+   "independents": [
+    [
+     "Lyne",
+     "Robert Oakeshott",
+     12.73
+    ],
+    [
+     "New England",
+     "Tony Windsor",
+     21.52
+    ]
+   ],
+   "changed": [],
+   "new": []
+  },
+  {
+   "year": "2013",
+   "seats": 48,
+   "party": {
+    "Liberal": 23,
+    "Labor": 18,
+    "Nationals": 7
+   },
+   "marginal_lt6": 17,
+   "fairly_safe_6_10": 8,
+   "safe_ge10": 23,
+   "median_margin": 9.83,
+   "independents": [],
+   "changed": [
+    [
+     "Banks",
+     "Labor",
+     "Liberal"
+    ],
+    [
+     "Barton",
+     "Labor",
+     "Liberal"
+    ],
+    [
+     "Dobell",
+     "Labor",
+     "Liberal"
+    ],
+    [
+     "Eden-Monaro",
+     "Labor",
+     "Liberal"
+    ],
+    [
+     "Lindsay",
+     "Labor",
+     "Liberal"
+    ],
+    [
+     "Lyne",
+     "Independent",
+     "Nationals"
+    ],
+    [
+     "New England",
+     "Independent",
+     "Nationals"
+    ],
+    [
+     "Page",
+     "Labor",
+     "Nationals"
+    ],
+    [
+     "Reid",
+     "Labor",
+     "Liberal"
+    ],
+    [
+     "Robertson",
+     "Labor",
+     "Liberal"
+    ]
+   ],
+   "new": []
+  },
+  {
+   "year": "2016",
+   "seats": 47,
+   "party": {
+    "Labor": 24,
+    "Liberal": 16,
+    "Nationals": 7
+   },
+   "marginal_lt6": 11,
+   "fairly_safe_6_10": 10,
+   "safe_ge10": 26,
+   "median_margin": 11.55,
+   "independents": [],
+   "changed": [
+    [
+     "Barton",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Dobell",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Eden-Monaro",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Lindsay",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Macarthur",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Macquarie",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Paterson",
+     "Liberal",
+     "Labor"
+    ]
+   ],
+   "new": [
+    "Whitlam"
+   ]
+  },
+  {
+   "year": "2019",
+   "seats": 47,
+   "party": {
+    "Labor": 24,
+    "Liberal": 15,
+    "Nationals": 7,
+    "Independent": 1
+   },
+   "marginal_lt6": 15,
+   "fairly_safe_6_10": 11,
+   "safe_ge10": 21,
+   "median_margin": 9.41,
+   "independents": [
+    [
+     "Warringah",
+     "Zali Steggall",
+     7.24
+    ]
+   ],
+   "changed": [
+    [
+     "Gilmore",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Lindsay",
+     "Labor",
+     "Liberal"
+    ],
+    [
+     "Warringah",
+     "Liberal",
+     "Independent"
+    ]
+   ],
+   "new": []
+  },
+  {
+   "year": "2022",
+   "seats": 47,
+   "party": {
+    "Labor": 26,
+    "Liberal": 9,
+    "Nationals": 7,
+    "Independent": 5
+   },
+   "marginal_lt6": 16,
+   "fairly_safe_6_10": 11,
+   "safe_ge10": 20,
+   "median_margin": 8.53,
+   "independents": [
+    [
+     "Fowler",
+     "Dai Le",
+     1.63
+    ],
+    [
+     "Mackellar",
+     "Sophie Scamps",
+     2.5
+    ],
+    [
+     "North Sydney",
+     "Kylea Jane Tink",
+     2.92
+    ],
+    [
+     "Wentworth",
+     "Allegra Spender",
+     4.19
+    ],
+    [
+     "Warringah",
+     "Zali Steggall",
+     10.96
+    ]
+   ],
+   "changed": [
+    [
+     "Bennelong",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Fowler",
+     "Labor",
+     "Independent"
+    ],
+    [
+     "Mackellar",
+     "Liberal",
+     "Independent"
+    ],
+    [
+     "North Sydney",
+     "Liberal",
+     "Independent"
+    ],
+    [
+     "Reid",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Robertson",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Wentworth",
+     "Liberal",
+     "Independent"
+    ]
+   ],
+   "new": []
+  },
+  {
+   "year": "2025",
+   "seats": 46,
+   "party": {
+    "Labor": 28,
+    "Liberal": 6,
+    "Independent": 6,
+    "Nationals": 6
+   },
+   "marginal_lt6": 10,
+   "fairly_safe_6_10": 17,
+   "safe_ge10": 19,
+   "median_margin": 9.274999999999999,
+   "independents": [
+    [
+     "Bradfield",
+     "Nicolette Boele",
+     0.01
+    ],
+    [
+     "Fowler",
+     "Dai Le",
+     2.68
+    ],
+    [
+     "Mackellar",
+     "Sophie Scamps",
+     5.66
+    ],
+    [
+     "Calare",
+     "Andrew Gee",
+     6.78
+    ],
+    [
+     "Wentworth",
+     "Allegra Spender",
+     8.34
+    ],
+    [
+     "Warringah",
+     "Zali Steggall",
+     11.2
+    ]
+   ],
+   "changed": [
+    [
+     "Banks",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Bradfield",
+     "Liberal",
+     "Independent"
+    ],
+    [
+     "Calare",
+     "Nationals",
+     "Independent"
+    ],
+    [
+     "Hughes",
+     "Liberal",
+     "Labor"
+    ]
+   ],
+   "new": []
+  }
+ ],
+ "nsw": [
+  {
+   "year": "2015",
+   "seats": 93,
+   "party": {
+    "Liberal": 37,
+    "Labor": 34,
+    "Nationals": 17,
+    "Greens": 3,
+    "Independent": 2
+   },
+   "marginal_lt6": 16,
+   "fairly_safe_6_10": 23,
+   "safe_ge10": 54,
+   "median_margin": 12.86,
+   "independents": [
+    [
+     "Sydney",
+     "Alex Greenwich",
+     8.07
+    ],
+    [
+     "Lake Macquarie",
+     "Greg Piper",
+     10.69
+    ]
+   ],
+   "changed": [],
+   "new": []
+  },
+  {
+   "year": "2019",
+   "seats": 93,
+   "party": {
+    "Labor": 36,
+    "Liberal": 35,
+    "Nationals": 13,
+    "Greens": 3,
+    "Shooters, Fishers and Farmers": 3,
+    "Independent": 3
+   },
+   "marginal_lt6": 17,
+   "fairly_safe_6_10": 13,
+   "safe_ge10": 62,
+   "median_margin": 12.66,
+   "independents": [
+    [
+     "Sydney",
+     "Alex Greenwich",
+     11.77
+    ],
+    [
+     "Wagga Wagga",
+     "Joe McGirr",
+     15.47
+    ],
+    [
+     "Lake Macquarie",
+     "Greg Piper",
+     22.11
+    ]
+   ],
+   "changed": [
+    [
+     "Barwon",
+     "Nationals",
+     "Shooters, Fishers and Farmers"
+    ],
+    [
+     "Coogee",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Lismore",
+     "Nationals",
+     "Labor"
+    ],
+    [
+     "Murray",
+     "Nationals",
+     "Shooters, Fishers and Farmers"
+    ],
+    [
+     "Orange",
+     "Nationals",
+     "Shooters, Fishers and Farmers"
+    ],
+    [
+     "Wagga Wagga",
+     "Liberal",
+     "Independent"
+    ]
+   ],
+   "new": []
+  },
+  {
+   "year": "2023",
+   "seats": 93,
+   "party": {
+    "Labor": 45,
+    "Liberal": 25,
+    "Nationals": 11,
+    "Independent": 9,
+    "Greens": 3
+   },
+   "marginal_lt6": 26,
+   "fairly_safe_6_10": 9,
+   "safe_ge10": 58,
+   "median_margin": 13.05,
+   "independents": [
+    [
+     "Kiama",
+     "Gareth Ward",
+     0.76
+    ],
+    [
+     "Wollondilly",
+     "Judy Hannan",
+     1.52
+    ],
+    [
+     "Wakehurst",
+     "Michael Regan",
+     4.47
+    ],
+    [
+     "Sydney",
+     "Alex Greenwich",
+     15.64
+    ],
+    [
+     "Barwon",
+     "Roy Butler",
+     15.99
+    ],
+    [
+     "Murray",
+     "Helen Dalton",
+     16.01
+    ],
+    [
+     "Orange",
+     "Philip Donato",
+     21.86
+    ],
+    [
+     "Wagga Wagga",
+     "Joe McGirr",
+     22.39
+    ],
+    [
+     "Lake Macquarie",
+     "Greg Piper",
+     24.12
+    ]
+   ],
+   "changed": [
+    [
+     "Barwon",
+     "Shooters, Fishers and Farmers",
+     "Independent"
+    ],
+    [
+     "Bega",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Camden",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "East Hills",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Heathcote",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Kiama",
+     "Liberal",
+     "Independent"
+    ],
+    [
+     "Monaro",
+     "Nationals",
+     "Labor"
+    ],
+    [
+     "Murray",
+     "Shooters, Fishers and Farmers",
+     "Independent"
+    ],
+    [
+     "Orange",
+     "Shooters, Fishers and Farmers",
+     "Independent"
+    ],
+    [
+     "Parramatta",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Penrith",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Port Macquarie",
+     "Nationals",
+     "Liberal"
+    ],
+    [
+     "Riverstone",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "South Coast",
+     "Liberal",
+     "Labor"
+    ],
+    [
+     "Wakehurst",
+     "Liberal",
+     "Independent"
+    ],
+    [
+     "Wollondilly",
+     "Liberal",
+     "Independent"
+    ]
+   ],
+   "new": [
+    "Badgerys Creek",
+    "Kellyville",
+    "Leppington",
+    "Wahroonga",
+    "Winston Hills"
+   ]
+  }
+ ]
+}

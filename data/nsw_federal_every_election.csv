@@ -1,0 +1,284 @@
+code,name,year,party_group,winner,party,election,status,enrolment,turnout_pct,informal_pct,fp_labor_pct,fp_coalition_pct,fp_greens_pct,fp_one_nation_pct,fp_independent_pct,tcp_winner_pct,runner_up,margin,tpp_labor_pct,swing,swing_basis,vacancies,elected_by_party,candidates
+2011:101,Banks,2010,Labor,Daryl Melham,Australian Labor Party,2010 federal election,final,98742,92.7,8.37,42.96,45.52,9.61,1.9,0.0,51.45,Liberal,1.45,51.45,-8.92,,1,,4
+2011:101,Banks,2013,Liberal,David Coleman,Liberal,2013 federal election,final,101490,92.87,9.95,41.6,47.01,5.0,0.0,0.9,51.83,Labor,1.83,48.17,3.28,,1,,8
+2011:102,Barton,2010,Labor,Robert McClelland,Australian Labor Party,2010 federal election,final,95231,91.62,9.82,48.48,40.67,10.85,0.0,0.0,56.86,Liberal,6.86,56.86,-8.08,,1,,3
+2011:102,Barton,2013,Liberal,Nickolas Varvaris,Liberal,2013 federal election,final,98663,92.18,12.04,40.43,42.35,5.98,0.86,3.84,50.31,Labor,0.31,49.69,7.17,,1,,8
+2011:103,Bennelong,2010,Liberal,John Alexander,Liberal,2010 federal election,final,98915,93.52,7.37,37.12,48.93,7.95,0.85,0.0,53.12,Labor,3.12,46.88,4.52,,1,,11
+2011:103,Bennelong,2013,Liberal,John Alexander,Liberal,2013 federal election,final,102508,93.38,7.52,33.15,52.99,8.42,0.0,0.0,57.77,Labor,7.77,42.23,4.65,,1,,8
+2011:104,Berowra,2010,Liberal,Philip Ruddock,Liberal,2010 federal election,final,95124,94.45,4.59,22.05,59.98,11.39,0.0,2.86,66.2,Labor,16.2,33.8,6.19,,1,,6
+2011:104,Berowra,2013,Liberal,Philip Ruddock,Liberal,2013 federal election,final,97000,94.58,5.55,18.93,61.44,10.02,0.0,3.89,69.07,Labor,19.07,30.93,2.87,,1,,7
+2011:105,Blaxland,2010,Labor,Jason Clare,Australian Labor Party,2010 federal election,final,95362,90.09,14.06,50.98,33.3,6.26,1.83,4.45,62.23,Liberal,12.23,62.23,-4.42,,1,,8
+2011:105,Blaxland,2013,Labor,Jason Clare,Australian Labor Party,2013 federal election,final,100261,90.32,13.67,56.78,32.72,3.09,0.0,0.0,61.43,Liberal,11.43,61.43,-0.8,,1,,7
+2011:106,Bradfield,2010,Liberal,Paul Fletcher,Liberal,2010 federal election,final,97255,93.4,4.1,19.22,64.45,16.34,0.0,0.0,68.18,Labor,18.18,31.82,4.32,,1,,3
+2011:106,Bradfield,2013,Liberal,Paul Fletcher,Liberal,2013 federal election,final,100458,93.66,5.74,17.72,64.84,12.89,0.0,0.0,70.78,Labor,20.78,29.22,2.6,,1,,6
+2011:107,Calare,2010,Nationals,John Cobb,The Nationals,2010 federal election,final,98463,95.34,4.93,29.05,52.41,6.0,0.0,10.34,60.74,Country Labor,10.74,39.26,7.28,,1,,7
+2011:107,Calare,2013,Nationals,John Cobb,The Nationals,2013 federal election,final,102038,95.32,6.11,26.22,57.65,4.44,0.0,2.61,65.97,Labor,15.97,34.03,5.23,,1,,9
+2011:108,Charlton,2010,Labor,Greg Combet,Australian Labor Party,2010 federal election,final,94474,94.48,6.92,53.15,30.71,8.83,0.0,3.43,62.67,Liberal,12.67,62.67,-0.24,,1,,6
+2011:108,Charlton,2013,Labor,Pat Conroy,Australian Labor Party,2013 federal election,final,98551,94.39,7.11,46.44,28.53,6.74,2.62,0.0,59.23,Liberal,9.23,59.23,-3.44,,1,,7
+2011:109,Chifley,2010,Labor,Ed Husic,Australian Labor Party,2010 federal election,final,97605,92.69,11.16,51.58,30.32,8.43,1.97,0.0,62.34,Liberal,12.34,62.34,-7.34,,1,,7
+2011:109,Chifley,2013,Labor,Ed Husic,Australian Labor Party,2013 federal election,final,102369,92.79,13.36,53.28,32.17,2.67,1.7,2.13,60.55,Liberal,10.55,60.55,-1.79,,1,,9
+2011:110,Cook,2010,Liberal,Scott Morrison,Liberal,2010 federal election,final,100733,94.42,5.81,28.81,57.88,7.73,1.11,1.75,62.66,Labor,12.66,37.34,6.32,,1,,7
+2011:110,Cook,2013,Liberal,Scott Morrison,Liberal,2013 federal election,final,104183,94.17,5.92,24.76,60.35,6.56,0.0,1.43,66.35,Labor,16.35,33.65,3.69,,1,,7
+2011:111,Cowper,2010,Nationals,Luke Hartsuyker,The Nationals,2010 federal election,final,94654,94.05,4.33,27.82,50.77,9.09,0.0,9.92,59.27,Labor,9.27,40.73,8.03,,1,,5
+2011:111,Cowper,2013,Nationals,Luke Hartsuyker,The Nationals,2013 federal election,final,97180,93.84,5.28,25.37,53.05,12.37,0.0,0.0,61.71,Country Labor,11.71,38.29,2.44,,1,,5
+2011:112,Cunningham,2010,Labor,Sharon Bird,Australian Labor Party,2010 federal election,final,100643,93.77,5.68,49.17,32.85,15.12,0.0,0.0,63.17,Liberal,13.17,63.17,-3.7,,1,,5
+2011:112,Cunningham,2013,Labor,Sharon Bird,Australian Labor Party,2013 federal election,final,104092,93.56,6.37,45.54,33.65,11.77,0.0,0.0,59.88,Liberal,9.88,59.88,-3.29,,1,,7
+2011:113,Dobell,2010,Labor,Craig Thomson,Australian Labor Party,2010 federal election,final,93646,94.02,6.06,46.27,40.24,8.61,0.0,0.0,55.07,Liberal,5.07,55.07,1.14,,1,,5
+2011:113,Dobell,2013,Liberal,Karen McNamara,Liberal,2013 federal election,final,99239,93.85,7.51,35.11,41.35,4.92,0.0,12.23,50.68,Labor,0.68,49.32,5.75,,1,,9
+2011:114,Eden-Monaro,2010,Labor,Mike Kelly,Australian Labor Party,2010 federal election,final,96465,94.39,6.25,43.61,43.19,9.72,0.0,1.85,54.24,Liberal,4.24,54.24,1.95,,1,,8
+2011:114,Eden-Monaro,2013,Liberal,Peter Hendy,Liberal,2013 federal election,final,100021,94.53,5.54,38.78,45.27,7.53,0.0,1.37,50.61,Labor,0.61,49.39,4.85,,1,,8
+2011:115,Farrer,2010,Liberal,Sussan Ley,Liberal,2010 federal election,final,94026,94.18,6.34,25.29,51.41,5.88,0.0,11.27,64.51,Country Labor,14.51,35.49,3.32,,1,,8
+2011:115,Farrer,2013,Liberal,Sussan Ley,Liberal,2013 federal election,final,94524,94.53,7.11,25.56,57.81,4.39,0.0,0.0,67.43,Labor,17.43,32.57,2.92,,1,,9
+2011:116,Fowler,2010,Labor,Chris Hayes,Australian Labor Party,2010 federal election,final,95564,92.29,12.83,52.86,36.94,6.69,0.0,0.0,58.76,Liberal,8.76,58.76,-13.81,,1,,4
+2011:116,Fowler,2013,Labor,Chris Hayes,Australian Labor Party,2013 federal election,final,99122,92.17,13.93,60.76,26.76,3.41,0.0,0.0,66.8,Liberal,16.8,66.8,8.04,,1,,6
+2011:117,Gilmore,2010,Liberal,Joanna Gash,Liberal,2010 federal election,final,96340,94.62,5.11,35.18,51.36,9.57,0.0,0.0,55.32,Labor,5.32,44.68,5.73,,1,,7
+2011:117,Gilmore,2013,Liberal,Ann Sudmalis,Liberal,2013 federal election,final,101469,94.27,5.17,35.05,46.0,9.3,0.0,0.0,52.65,Labor,2.65,47.35,-2.67,,1,,5
+2011:118,Grayndler,2010,Labor,Anthony Albanese,Australian Labor Party,2010 federal election,final,98112,91.31,7.08,46.09,24.24,25.9,0.0,0.0,54.23,The Greens,4.23,70.63,54.23,,1,,6
+2011:118,Grayndler,2013,Labor,Anthony Albanese,Australian Labor Party,2013 federal election,final,104808,91.32,7.0,47.2,24.7,23.03,0.0,0.0,70.34,Liberal,20.34,70.34,-0.29,,1,,6
+2011:119,Greenway,2010,Labor,Michelle Rowland,Australian Labor Party,2010 federal election,final,93837,94.19,10.27,42.32,42.03,6.01,0.0,1.64,50.88,Liberal,0.88,50.88,-4.79,,1,,11
+2011:119,Greenway,2013,Labor,Michelle Rowland,Australian Labor Party,2013 federal election,final,101829,93.97,9.98,44.48,40.04,3.69,0.0,0.0,52.98,Liberal,2.98,52.98,2.1,,1,,9
+2011:120,Hughes,2010,Liberal,Craig Kelly,Liberal,2010 federal election,final,97998,94.21,6.52,37.78,50.25,6.29,1.85,0.0,55.17,Labor,5.17,44.83,4.63,,1,,7
+2011:120,Hughes,2013,Liberal,Craig Kelly,Liberal,2013 federal election,final,101488,94.24,7.39,32.07,54.68,4.46,0.0,0.0,60.67,Labor,10.67,39.33,5.5,,1,,5
+2011:121,Hume,2010,Liberal,Alby Schultz,Liberal,2010 federal election,final,97719,94.95,5.13,31.86,54.92,7.65,0.0,0.0,58.72,Labor,8.72,41.28,3.37,,1,,7
+2011:121,Hume,2013,Liberal,Angus Taylor,Liberal,2013 federal election,final,102291,94.96,6.32,26.06,53.97,5.73,2.77,2.3,61.47,Country Labor,11.47,38.53,2.75,,1,,9
+2011:122,Hunter,2010,Labor,Joel Fitzgibbon,Australian Labor Party,2010 federal election,final,91523,94.73,6.21,54.31,31.05,8.92,3.35,0.0,62.48,The Nationals,12.48,62.48,-3.2,,1,,5
+2011:122,Hunter,2013,Labor,Joel Fitzgibbon,Australian Labor Party,2013 federal election,final,97291,94.52,6.54,44.5,35.11,5.89,3.78,0.0,53.67,The Nationals,3.67,53.67,-8.81,,1,,7
+2011:123,Kingsford Smith,2010,Labor,Peter Garrett,Australian Labor Party,2010 federal election,final,97730,91.38,8.15,43.83,41.25,12.05,0.89,0.0,55.16,Liberal,5.16,55.16,-8.1,,1,,6
+2011:123,Kingsford Smith,2013,Labor,Matt Thistlethwaite,Australian Labor Party,2013 federal election,final,102418,92.01,8.63,42.02,43.5,9.79,0.0,0.0,52.74,Liberal,2.74,52.74,-2.42,,1,,7
+2011:124,Lindsay,2010,Labor,David Bradbury,Australian Labor Party,2010 federal election,final,95975,94.43,8.17,44.55,43.39,4.74,0.0,1.9,51.12,Liberal,1.12,51.12,-5.16,,1,,7
+2011:124,Lindsay,2013,Liberal,Fiona Scott,Liberal,2013 federal election,final,101229,94.34,8.21,39.03,46.64,3.06,2.17,0.0,52.99,Labor,2.99,47.01,4.11,,1,,8
+2011:125,Lyne,2010,Independent,Robert Oakeshott,Independent,2010 federal election,final,92535,95.38,3.73,13.49,34.39,4.29,0.0,47.84,62.73,The Nationals,12.73,37.55,62.73,,1,,5
+2011:125,Lyne,2013,Nationals,David Gillespie,The Nationals,2013 federal election,final,97138,94.77,6.31,21.28,53.19,6.19,2.56,7.61,64.77,Labor,14.77,35.23,2.32,,1,,9
+2011:126,Macarthur,2010,Liberal,Russell Matheson,Liberal,2010 federal election,final,90040,94.52,8.11,38.55,47.4,5.56,2.99,0.0,53.02,Labor,3.02,46.98,3.53,,1,,8
+2011:126,Macarthur,2013,Liberal,Russell Matheson,Liberal,2013 federal election,final,97941,94.17,7.83,30.63,54.33,4.62,0.0,0.0,61.36,Labor,11.36,38.64,8.34,,1,,6
+2011:127,Mackellar,2010,Liberal,Bronwyn Bishop,Liberal,2010 federal election,final,98520,93.26,5.2,21.1,62.12,16.77,0.0,0.0,65.72,Labor,15.72,34.28,3.34,,1,,3
+2011:127,Mackellar,2013,Liberal,Bronwyn Bishop,Liberal,2013 federal election,final,102861,93.39,5.75,17.24,62.43,14.19,0.0,0.0,68.84,Labor,18.84,31.16,3.12,,1,,5
+2011:128,Macquarie,2010,Liberal,Louise Markus,Liberal,2010 federal election,final,97536,94.81,5.48,32.36,46.86,14.09,0.0,2.03,51.26,Labor,1.26,48.74,1.54,,1,,9
+2011:128,Macquarie,2013,Liberal,Louise Markus,Liberal,2013 federal election,final,100681,94.64,5.63,31.55,47.36,11.1,0.0,0.0,54.48,Labor,4.48,45.52,3.22,,1,,8
+2011:129,McMahon,2010,Labor,Chris Bowen,Australian Labor Party,2010 federal election,final,96061,93.24,10.84,51.26,36.25,8.05,0.0,0.0,57.81,Liberal,7.81,57.81,-5.96,,1,,4
+2011:129,McMahon,2013,Labor,Chris Bowen,Australian Labor Party,2013 federal election,final,99279,93.58,11.35,50.19,40.59,2.93,0.0,0.0,55.32,Liberal,5.32,55.32,-2.49,,1,,5
+2011:130,Mitchell,2010,Liberal,Alex Hawke,Liberal,2010 federal election,final,93573,94.77,5.58,26.33,62.66,7.6,0.0,0.0,67.16,Labor,17.16,32.84,7.51,,1,,4
+2011:130,Mitchell,2013,Liberal,Alex Hawke,Liberal,2013 federal election,final,97682,94.63,6.31,21.66,65.47,6.41,0.0,0.0,72.08,Labor,22.08,27.92,4.92,,1,,6
+2011:131,New England,2010,Independent,Tony Windsor,Independent,2010 federal election,final,99616,94.88,3.54,8.13,25.22,3.57,0.87,61.88,71.52,The Nationals,21.52,33.2,-2.89,,1,,6
+2011:131,New England,2013,Nationals,Barnaby Joyce,The Nationals,2013 federal election,final,102116,95.16,6.05,11.86,54.21,4.58,1.72,20.41,64.46,Independent,14.46,29.29,64.46,,1,,9
+2011:132,Newcastle,2010,Labor,Sharon Grierson,Australian Labor Party,2010 federal election,final,92855,93.6,5.69,47.89,31.33,15.47,0.0,0.0,62.49,Liberal,12.49,62.49,-3.42,,1,,7
+2011:132,Newcastle,2013,Labor,Sharon Claydon,Australian Labor Party,2013 federal election,final,97397,93.58,6.2,43.73,34.66,12.0,0.0,2.42,58.83,Liberal,8.83,58.83,-3.66,,1,,10
+2011:133,North Sydney,2010,Liberal,Joe Hockey,Liberal,2010 federal election,final,97578,91.92,4.44,22.12,59.71,15.53,0.0,0.0,64.06,Labor,14.06,35.94,8.55,,1,,5
+2011:133,North Sydney,2013,Liberal,Joe Hockey,Liberal,2013 federal election,final,101333,92.25,5.38,20.91,61.04,15.35,0.0,0.0,65.89,Labor,15.89,34.11,1.83,,1,,6
+2011:134,Page,2010,Labor,Janelle Saffin,Australian Labor Party,2010 federal election,final,94336,94.66,4.39,45.73,42.47,8.58,0.0,2.52,54.19,The Nationals,4.19,54.19,1.83,,1,,6
+2011:134,Page,2013,Nationals,Kevin Hogan,The Nationals,2013 federal election,final,95724,94.19,4.68,38.79,46.65,6.52,1.61,0.0,52.52,Labor,2.52,47.48,6.71,,1,,6
+2011:135,Parkes,2010,Nationals,Mark Coulton,The Nationals,2010 federal election,final,100170,94.32,5.02,21.26,59.23,5.6,0.0,13.9,68.86,Country Labor,18.86,31.14,5.19,,1,,5
+2011:135,Parkes,2013,Nationals,Mark Coulton,The Nationals,2013 federal election,final,101936,94.33,5.74,20.8,64.01,5.18,0.0,0.0,72.35,Country Labor,22.35,27.65,3.49,,1,,5
+2011:136,Parramatta,2010,Labor,Julie Owens,Australian Labor Party,2010 federal election,final,93999,91.21,8.65,44.46,40.72,7.96,0.0,1.83,54.37,Liberal,4.37,54.37,-5.49,,1,,7
+2011:136,Parramatta,2013,Labor,Julie Owens,Australian Labor Party,2013 federal election,final,98602,91.37,10.52,43.28,44.31,5.29,1.02,1.49,50.57,Liberal,0.57,50.57,-3.8,,1,,8
+2011:137,Paterson,2010,Liberal,Bob Baldwin,Liberal,2010 federal election,final,92140,94.76,5.64,38.26,51.3,5.99,1.27,0.85,55.33,Labor,5.33,44.67,4.75,,1,,8
+2011:137,Paterson,2013,Liberal,Bob Baldwin,Liberal,2013 federal election,final,97107,94.6,5.17,29.63,53.86,6.67,0.0,0.0,59.78,Labor,9.78,40.22,4.45,,1,,7
+2011:138,Reid,2010,Labor,John Murphy,Australian Labor Party,2010 federal election,final,95878,91.06,8.8,41.51,43.11,11.18,0.0,0.0,52.68,Liberal,2.68,52.68,-8.16,,1,,5
+2011:138,Reid,2013,Liberal,Craig Laundy,Liberal,2013 federal election,final,103761,91.39,9.49,41.24,47.11,6.95,0.0,1.42,50.85,Labor,0.85,49.15,3.53,,1,,8
+2011:139,Richmond,2010,Labor,Justine Elliot,Australian Labor Party,2010 federal election,final,92391,92.64,5.55,39.19,40.29,16.15,0.0,3.75,56.99,The Nationals,6.99,56.99,-1.88,,1,,9
+2011:139,Richmond,2013,Labor,Justine Elliot,Australian Labor Party,2013 federal election,final,97421,92.06,4.91,33.51,37.6,17.69,0.0,2.31,52.98,The Nationals,2.98,52.98,-4.01,,1,,6
+2011:140,Riverina,2010,Nationals,Michael McCormack,The Nationals,2010 federal election,final,98584,94.71,5.76,22.23,63.22,4.5,1.6,5.85,68.17,Country Labor,18.17,31.83,3.62,,1,,9
+2011:140,Riverina,2013,Nationals,Michael McCormack,The Nationals,2013 federal election,final,100115,94.46,6.97,23.99,59.18,3.6,0.0,0.0,71.17,Labor,21.17,28.83,3.0,,1,,10
+2011:141,Robertson,2010,Labor,Deborah O'Neill,Australian Labor Party,2010 federal election,final,96588,94.36,6.36,39.76,44.21,8.99,0.67,3.68,51.0,Liberal,1.0,51.0,0.91,,1,,10
+2011:141,Robertson,2013,Liberal,Lucy Wicks,Liberal,2013 federal election,final,100815,93.98,5.91,35.36,43.42,5.57,0.0,12.06,53.0,Labor,3.0,47.0,4.0,,1,,9
+2011:142,Shortland,2010,Labor,Jill Hall,Australian Labor Party,2010 federal election,final,94224,94.86,6.34,53.74,33.16,10.33,2.06,0.0,62.85,Liberal,12.85,62.85,-1.89,,1,,5
+2011:142,Shortland,2013,Labor,Jill Griffiths Hall,Australian Labor Party,2013 federal election,final,96947,94.42,6.01,48.69,37.81,6.04,0.0,0.0,57.21,Liberal,7.21,57.21,-5.64,,1,,5
+2011:143,Sydney,2010,Labor,Tanya Plibersek,Australian Labor Party,2010 federal election,final,95286,88.15,5.5,43.29,28.1,23.75,0.0,1.54,67.07,Liberal,17.07,67.07,-2.25,,1,,7
+2011:143,Sydney,2013,Labor,Tanya Plibersek,Australian Labor Party,2013 federal election,final,106401,88.33,6.2,46.03,30.52,17.33,0.0,2.28,64.65,Liberal,14.65,64.65,-2.42,,1,,9
+2011:144,Throsby,2010,Labor,Stephen Jones,Australian Labor Party,2010 federal election,final,95871,93.63,6.9,50.53,35.63,11.93,0.0,0.0,62.11,Liberal,12.11,62.11,-4.65,,1,,5
+2011:144,Throsby,2013,Labor,Stephen Jones,Australian Labor Party,2013 federal election,final,98401,94.07,8.83,45.49,37.96,5.47,0.0,2.31,57.77,Liberal,7.77,57.77,-4.34,,1,,11
+2011:145,Warringah,2010,Liberal,Tony Abbott,Liberal,2010 federal election,final,96708,92.14,4.64,21.64,58.92,16.34,0.0,0.0,63.09,Labor,13.09,36.91,4.31,,1,,5
+2011:145,Warringah,2013,Liberal,Tony Abbott,Liberal,2013 federal election,final,102672,91.95,5.38,19.32,60.89,15.53,0.0,0.0,65.35,Labor,15.35,34.65,2.26,,1,,7
+2011:146,Watson,2010,Labor,Tony Burke,Australian Labor Party,2010 federal election,final,97761,90.04,12.8,50.43,37.17,9.62,0.0,2.78,59.14,Liberal,9.14,59.14,-9.06,,1,,4
+2011:146,Watson,2013,Labor,Tony Burke,Australian Labor Party,2013 federal election,final,101285,90.68,13.95,50.64,38.74,5.28,0.0,0.0,56.81,Liberal,6.81,56.81,-2.33,,1,,7
+2011:147,Wentworth,2010,Liberal,Malcolm Turnbull,Liberal,2010 federal election,final,101446,89.47,4.5,21.07,59.57,17.44,0.0,1.15,64.86,Labor,14.86,35.14,11.01,,1,,7
+2011:147,Wentworth,2013,Liberal,Malcolm Turnbull,Liberal,2013 federal election,final,109347,89.3,5.7,19.37,63.32,14.61,0.0,1.14,67.72,Labor,17.72,32.28,2.86,,1,,6
+2011:148,Werriwa,2010,Labor,Laurie Ferguson,Australian Labor Party,2010 federal election,final,90963,92.35,10.35,48.57,38.72,12.7,0.0,0.0,56.75,Liberal,6.75,56.75,-8.32,,1,,3
+2011:148,Werriwa,2013,Labor,Laurie Ferguson,Australian Labor Party,2013 federal election,final,96020,92.49,12.87,46.11,39.67,3.27,1.96,0.0,52.24,Liberal,2.24,52.24,-4.51,,1,,8
+2016:101,Banks,2016,Liberal,David Coleman,Liberal,2016 federal election,final,104891,91.99,6.9,39.95,43.89,5.82,0.0,1.49,51.44,Labor,1.44,48.56,-1.36,,1,,7
+2016:102,Barton,2016,Labor,Linda Burney,Australian Labor Party,2016 federal election,final,106511,89.84,8.35,47.75,35.39,8.83,0.0,2.55,58.3,Liberal,8.3,58.3,3.91,,1,,6
+2016:103,Bennelong,2016,Liberal,John Alexander,Liberal,2016 federal election,final,105962,91.71,5.09,28.48,50.41,9.13,0.0,3.13,59.72,Labor,9.72,40.28,1.95,,1,,7
+2016:104,Berowra,2016,Liberal,Julian Leeser,Liberal,2016 federal election,final,105245,93.21,4.16,19.88,57.09,11.5,0.0,3.92,66.45,Labor,16.45,33.55,-2.6,,1,,7
+2016:105,Blaxland,2016,Labor,Jason Clare,Australian Labor Party,2016 federal election,final,103506,87.25,11.55,63.31,24.82,4.63,0.0,0.0,69.48,Liberal,19.48,69.48,8.24,,1,,5
+2016:106,Bradfield,2016,Liberal,Paul Fletcher,Liberal,2016 federal election,final,105662,91.88,3.55,17.01,61.12,11.68,0.0,4.54,71.04,Labor,21.04,28.96,0.1,,1,,6
+2016:107,Calare,2016,Nationals,Andrew Gee,The Nationals,2016 federal election,final,112957,93.64,5.19,27.06,54.12,7.22,0.0,3.83,61.81,Labor,11.81,38.19,-3.16,,1,,7
+2016:108,Chifley,2016,Labor,Ed Husic,Australian Labor Party,2016 federal election,final,103864,89.88,8.34,61.09,22.66,4.54,0.0,2.56,69.19,Liberal,19.19,69.19,8.26,,1,,5
+2016:109,Cook,2016,Liberal,Scott Morrison,Liberal,2016 federal election,final,104340,92.36,5.17,26.57,58.35,6.78,0.0,3.45,65.39,Labor,15.39,34.61,-0.32,,1,,5
+2016:110,Cowper,2016,Nationals,Luke Hartsuyker,The Nationals,2016 federal election,final,118260,92.23,5.15,13.61,45.97,6.67,0.0,29.63,54.56,Independent,4.56,37.42,54.56,,1,,7
+2016:111,Cunningham,2016,Labor,Sharon Bird,Australian Labor Party,2016 federal election,final,111304,91.51,4.84,47.89,29.16,14.65,0.0,0.0,63.32,Liberal,13.32,63.32,2.03,,1,,6
+2016:112,Dobell,2016,Labor,Emma McBride,Australian Labor Party,2016 federal election,final,111630,91.94,5.8,42.88,37.84,5.8,8.61,2.23,54.81,Liberal,4.81,54.81,4.63,,1,,7
+2016:113,Eden-Monaro,2016,Labor,Mike Kelly,Australian Labor Party,2016 federal election,final,107817,93.55,6.34,41.88,41.34,7.6,0.0,3.68,52.93,Liberal,2.93,52.93,5.84,,1,,9
+2016:114,Farrer,2016,Liberal,Sussan Ley,Liberal,2016 federal election,final,111388,92.63,6.4,18.11,57.87,8.22,0.0,4.28,70.53,Labor,20.53,29.47,-1.18,,1,,7
+2016:115,Fowler,2016,Labor,Chris Hayes,Australian Labor Party,2016 federal election,final,105449,89.73,10.41,60.82,25.73,6.21,0.0,0.0,67.49,Liberal,17.49,67.49,4.6,,1,,5
+2016:116,Gilmore,2016,Liberal,Ann Sudmalis,Liberal,2016 federal election,final,115878,92.87,4.13,39.23,45.28,10.49,0.0,0.0,50.73,Labor,0.73,49.27,-3.05,,1,,4
+2016:117,Grayndler,2016,Labor,Anthony Albanese,Australian Labor Party,2016 federal election,final,105586,89.28,6.73,46.07,23.31,22.24,0.0,0.0,65.82,The Greens,15.82,72.36,65.82,,1,,11
+2016:118,Greenway,2016,Labor,Michelle Rowland,Australian Labor Party,2016 federal election,final,104377,92.32,7.56,49.08,37.7,3.76,0.0,1.96,56.31,Liberal,6.31,56.31,3.33,,1,,8
+2016:119,Hughes,2016,Liberal,Craig Kelly,Liberal,2016 federal election,final,104413,93.94,4.4,31.88,51.97,7.37,0.0,0.0,59.33,Labor,9.33,40.67,-2.48,,1,,5
+2016:120,Hume,2016,Liberal,Angus Taylor,Liberal,2016 federal election,final,107130,93.57,5.3,31.84,53.83,6.61,0.0,0.0,60.18,Labor,10.18,39.82,-3.4,,1,,6
+2016:121,Hunter,2016,Labor,Joel Fitzgibbon,Australian Labor Party,2016 federal election,final,113417,92.33,7.88,51.79,26.34,7.09,0.0,11.4,62.46,The Nationals,12.46,62.46,6.78,,1,,8
+2016:122,Kingsford Smith,2016,Labor,Matt Thistlethwaite,Australian Labor Party,2016 federal election,final,108671,89.24,5.0,47.37,37.54,10.53,0.0,0.0,58.57,Liberal,8.57,58.57,5.83,,1,,5
+2016:123,Lindsay,2016,Labor,Emma Husar,Australian Labor Party,2016 federal election,final,109724,92.22,11.77,41.08,39.29,3.58,0.0,0.0,51.11,Liberal,1.11,51.11,4.1,,1,,11
+2016:124,Lyne,2016,Nationals,David Gillespie,The Nationals,2016 federal election,final,111790,93.44,4.59,26.56,49.57,9.44,0.0,11.39,61.63,Labor,11.63,38.37,-1.89,,1,,6
+2016:125,Macarthur,2016,Labor,Mike Freelander,Australian Labor Party,2016 federal election,final,104857,91.83,6.62,51.88,35.85,4.27,0.0,0.0,58.33,Liberal,8.33,58.33,11.72,,1,,5
+2016:126,Mackellar,2016,Liberal,Jason Falinski,Liberal,2016 federal election,final,108268,91.66,5.26,17.32,51.17,14.05,0.0,14.9,65.74,Labor,15.74,34.26,-3.1,,1,,7
+2016:127,Macquarie,2016,Labor,Susan Templeman,Australian Labor Party,2016 federal election,final,104774,93.38,6.53,35.52,39.03,11.22,0.0,0.0,52.19,Liberal,2.19,52.19,6.67,,1,,9
+2016:128,McMahon,2016,Labor,Chris Bowen,Australian Labor Party,2016 federal election,final,106159,89.94,9.89,53.44,30.05,5.42,0.0,1.79,62.11,Liberal,12.11,62.11,7.48,,1,,6
+2016:129,Mitchell,2016,Liberal,Alex Hawke,Liberal,2016 federal election,final,102410,93.26,4.51,24.61,60.49,7.99,0.0,0.0,67.82,Labor,17.82,32.18,-3.57,,1,,4
+2016:130,New England,2016,Nationals,Barnaby Joyce,The Nationals,2016 federal election,final,109461,93.37,7.04,7.01,53.5,2.92,0.0,32.92,58.52,Independent,8.52,33.58,58.52,,1,,10
+2016:131,Newcastle,2016,Labor,Sharon Claydon,Australian Labor Party,2016 federal election,final,113334,91.92,4.74,48.1,29.92,13.66,0.0,2.76,63.84,Liberal,13.84,63.84,4.44,,1,,7
+2016:132,North Sydney,2016,Liberal,Trent Zimmerman,Liberal,2016 federal election,final,107040,90.71,4.76,16.8,52.88,13.02,0.0,12.79,63.61,Labor,13.61,36.39,-2.1,,1,,8
+2016:133,Page,2016,Nationals,Kevin Hogan,The Nationals,2016 federal election,final,117263,92.78,3.84,34.86,48.3,11.14,0.0,0.0,52.3,Labor,2.3,47.7,-0.8,,1,,6
+2016:134,Parkes,2016,Nationals,Mark Coulton,The Nationals,2016 federal election,final,107363,91.95,5.24,28.57,58.65,6.25,0.0,0.0,65.1,Labor,15.1,34.9,-4.87,,1,,5
+2016:135,Parramatta,2016,Labor,Julie Owens,Australian Labor Party,2016 federal election,final,101538,89.02,9.26,46.46,36.83,6.88,0.0,2.5,57.67,Liberal,7.67,57.67,6.35,,1,,8
+2016:136,Paterson,2016,Labor,Meryl Swanson,Australian Labor Party,2016 federal election,final,112541,93.49,4.89,46.06,31.51,5.79,13.05,0.0,60.74,Liberal,10.74,60.74,10.47,,1,,7
+2016:137,Reid,2016,Liberal,Craig Laundy,Liberal,2016 federal election,final,105459,90.41,4.98,36.33,48.8,8.47,0.0,0.0,54.69,Labor,4.69,45.31,1.36,,1,,5
+2016:138,Richmond,2016,Labor,Justine Elliot,Australian Labor Party,2016 federal election,final,112715,90.62,3.67,31.05,37.61,20.44,6.26,0.0,53.96,The Nationals,3.96,53.96,2.38,,1,,6
+2016:139,Riverina,2016,Nationals,Michael McCormack,The Nationals,2016 federal election,final,111026,93.41,4.61,25.52,57.2,4.49,0.0,6.12,66.44,Labor,16.44,33.56,-2.55,,1,,6
+2016:140,Robertson,2016,Liberal,Lucy Wicks,Liberal,2016 federal election,final,108435,92.52,5.03,38.43,46.1,8.35,0.0,2.86,51.14,Labor,1.14,48.86,-1.95,,1,,7
+2016:141,Shortland,2016,Labor,Pat Conroy,Australian Labor Party,2016 federal election,final,110100,93.45,4.71,51.17,35.2,9.46,0.0,0.0,59.94,Liberal,9.94,59.94,2.54,,1,,4
+2016:142,Sydney,2016,Labor,Tanya Plibersek,Australian Labor Party,2016 federal election,final,110302,84.77,5.99,43.74,29.15,18.81,0.0,0.0,65.31,Liberal,15.31,65.31,2.44,,1,,10
+2016:143,Warringah,2016,Liberal,Tony Abbott,Liberal,2016 federal election,final,102645,89.9,6.08,14.79,51.65,12.19,0.0,12.12,61.55,The Greens,11.55,38.91,61.55,,1,,10
+2016:144,Watson,2016,Labor,Tony Burke,Australian Labor Party,2016 federal election,final,105422,88.37,10.65,55.39,25.39,6.67,0.0,0.0,67.58,Liberal,17.58,67.58,8.76,,1,,6
+2016:145,Wentworth,2016,Liberal,Malcolm Turnbull,Liberal,2016 federal election,final,102782,86.24,5.13,17.73,62.26,14.86,0.0,1.15,67.75,Labor,17.75,32.25,-1.17,,1,,8
+2016:146,Werriwa,2016,Labor,Anne Stanley,Australian Labor Party,2016 federal election,final,108557,90.22,8.76,52.14,36.56,4.6,0.0,0.0,58.2,Liberal,8.2,58.2,1.67,,1,,4
+2016:147,Whitlam,2016,Labor,Stephen Jones,Australian Labor Party,2016 federal election,final,112051,92.88,5.41,52.76,32.72,8.29,0.0,0.0,63.72,Liberal,13.72,63.72,6.81,,1,,6
+2018:101,Banks,2019,Liberal,David Coleman,Liberal,2019 federal election,final,106253,93.03,7.2,36.35,50.92,5.82,0.0,0.0,56.26,Labor,6.26,43.74,4.82,,1,,6
+2018:102,Barton,2019,Labor,Linda Burney,Australian Labor Party,2019 federal election,final,108992,91.18,9.53,49.19,33.49,9.03,3.66,0.0,59.41,Liberal,9.41,59.41,1.11,,1,,6
+2018:103,Bennelong,2019,Liberal,John Alexander,Liberal,2019 federal election,final,108815,93.32,5.16,34.03,50.82,9.47,0.0,0.0,56.91,Labor,6.91,43.09,-2.81,,1,,5
+2018:104,Berowra,2019,Liberal,Julian Leeser,Liberal,2019 federal election,final,106331,94.39,6.4,21.1,57.2,11.88,0.0,2.77,65.65,Labor,15.65,34.35,-0.8,,1,,9
+2018:105,Blaxland,2019,Labor,Jason Clare,Australian Labor Party,2019 federal election,final,105383,88.45,13.3,57.78,28.82,5.36,0.0,0.0,64.72,Liberal,14.72,64.72,-4.76,,1,,5
+2018:106,Bradfield,2019,Liberal,Paul Fletcher,Liberal,2019 federal election,final,107304,93.38,4.05,21.18,60.33,13.71,0.0,0.0,66.56,Labor,16.56,33.44,-4.48,,1,,5
+2018:107,Calare,2019,Nationals,Andrew Gee,The Nationals,2019 federal election,final,118099,93.6,5.66,22.13,49.29,6.06,0.0,0.0,63.29,Labor,13.29,36.71,1.48,,1,,7
+2018:108,Chifley,2019,Labor,Ed Husic,Australian Labor Party,2019 federal election,final,111980,89.96,9.66,54.3,27.92,5.06,0.0,1.74,62.37,Liberal,12.37,62.37,-6.82,,1,,6
+2018:109,Cook,2019,Liberal,Scott Morrison,Liberal,2019 federal election,final,106957,93.65,6.13,23.1,64.29,6.81,3.49,0.0,69.02,Labor,19.02,30.98,3.63,,1,,7
+2018:110,Cowper,2019,Nationals,Pat Conaghan,The Nationals,2019 federal election,final,124340,92.03,7.78,13.79,47.07,5.94,0.0,25.87,56.79,Independent,6.79,38.12,2.23,,1,,8
+2018:111,Cunningham,2019,Labor,Sharon Bird,Australian Labor Party,2019 federal election,final,115231,92.65,5.7,46.61,30.97,15.09,0.0,0.0,63.41,Liberal,13.41,63.41,0.09,,1,,6
+2018:112,Dobell,2019,Labor,Emma McBride,Australian Labor Party,2019 federal election,final,117206,92.05,5.97,41.49,40.73,7.47,0.0,3.13,51.5,Liberal,1.5,51.5,-3.31,,1,,6
+2018:113,Eden-Monaro,2019,Labor,Mike Kelly,Australian Labor Party,2019 federal election,final,114147,93.31,6.8,39.17,43.96,8.78,0.0,4.16,50.85,Liberal,0.85,50.85,-2.08,,1,,8
+2018:114,Farrer,2019,Liberal,Sussan Ley,Liberal,2019 federal election,final,115525,92.64,9.13,14.64,51.83,4.66,0.0,21.78,60.94,Independent,10.94,30.17,60.94,,1,,9
+2018:115,Fowler,2019,Labor,Chris Hayes,Australian Labor Party,2019 federal election,final,106941,90.04,13.11,54.54,30.05,5.54,0.0,0.0,63.99,Liberal,13.99,63.99,-3.5,,1,,5
+2018:116,Gilmore,2019,Labor,Fiona Phillips,Australian Labor Party,2019 federal election,final,122364,92.88,5.25,36.19,41.69,9.97,0.0,7.04,52.61,Liberal,2.61,52.61,3.34,,1,,7
+2018:117,Grayndler,2019,Labor,Anthony Albanese,Australian Labor Party,2019 federal election,final,109567,91.33,4.25,50.86,21.76,22.55,0.0,0.0,66.3,The Greens,16.3,73.83,0.48,,1,,6
+2018:118,Greenway,2019,Labor,Michelle Rowland,Australian Labor Party,2019 federal election,final,110299,92.87,6.76,45.97,40.58,5.5,0.0,0.0,52.8,Liberal,2.8,52.8,-3.51,,1,,6
+2018:119,Hughes,2019,Liberal,Craig Kelly,Liberal,2019 federal election,final,106204,94.82,5.17,30.46,53.16,6.94,0.0,2.08,59.85,Labor,9.85,40.15,0.52,,1,,7
+2018:120,Hume,2019,Liberal,Angus Taylor,Liberal,2019 federal election,final,116405,94.09,6.46,26.57,55.72,5.1,0.0,5.92,62.99,Labor,12.99,37.01,2.81,,1,,7
+2018:121,Hunter,2019,Labor,Joel Fitzgibbon,Australian Labor Party,2019 federal election,final,121436,92.29,8.97,37.57,23.47,6.87,21.59,0.0,52.98,The Nationals,2.98,52.98,-9.48,,1,,8
+2018:122,Kingsford Smith,2019,Labor,Matt Thistlethwaite,Australian Labor Party,2019 federal election,final,111098,90.17,5.79,45.17,36.43,12.1,0.0,0.0,58.81,Liberal,8.81,58.81,0.24,,1,,7
+2018:123,Lindsay,2019,Liberal,Melissa McIntosh,Liberal,2019 federal election,final,118734,92.25,11.08,35.61,48.89,4.91,0.0,2.86,55.04,Labor,5.04,44.96,6.15,,1,,9
+2018:124,Lyne,2019,Nationals,David Gillespie,The Nationals,2019 federal election,final,118726,93.73,9.07,24.09,57.11,6.51,0.0,5.11,65.17,Labor,15.17,34.83,3.54,,1,,9
+2018:125,Macarthur,2019,Labor,Mike Freelander,Australian Labor Party,2019 federal election,final,119094,91.66,8.85,47.78,30.85,4.42,8.6,0.0,58.4,Liberal,8.4,58.4,0.07,,1,,7
+2018:126,Mackellar,2019,Liberal,Jason Falinski,Liberal,2019 federal election,final,110817,93.05,4.71,16.94,53.01,11.48,0.0,12.19,63.22,Labor,13.22,36.78,-2.52,,1,,7
+2018:127,Macquarie,2019,Labor,Susan Templeman,Australian Labor Party,2019 federal election,final,107962,93.82,4.28,38.27,44.85,9.15,0.0,0.0,50.19,Liberal,0.19,50.19,-2.0,,1,,5
+2018:128,McMahon,2019,Labor,Chris Bowen,Australian Labor Party,2019 federal election,final,106754,90.98,12.08,46.08,33.31,4.94,8.25,0.0,56.64,Liberal,6.64,56.64,-5.47,,1,,6
+2018:129,Mitchell,2019,Liberal,Alex Hawke,Liberal,2019 federal election,final,110345,94.13,5.04,23.94,62.05,8.07,0.0,0.0,68.63,Labor,18.63,31.37,0.81,,1,,5
+2018:130,New England,2019,Nationals,Barnaby Joyce,The Nationals,2019 federal election,final,111893,93.34,6.82,12.75,54.82,4.43,0.0,21.14,64.36,Independent,14.36,32.37,64.36,,1,,8
+2018:131,Newcastle,2019,Labor,Sharon Claydon,Australian Labor Party,2019 federal election,final,117650,92.72,5.51,45.73,29.21,15.56,0.0,0.0,63.83,Liberal,13.83,63.83,-0.01,,1,,7
+2018:132,North Sydney,2019,Liberal,Trent Zimmerman,Liberal,2019 federal election,final,109218,92.4,4.04,25.08,51.96,13.62,0.0,4.44,59.27,Labor,9.27,40.73,-4.34,,1,,7
+2018:133,Page,2019,Nationals,Kevin Hogan,The Nationals,2019 federal election,final,122709,92.53,4.75,26.36,49.63,11.68,0.0,4.85,59.45,Labor,9.45,40.55,7.15,,1,,7
+2018:134,Parkes,2019,Nationals,Mark Coulton,The Nationals,2019 federal election,final,109513,91.13,5.86,23.56,58.82,4.17,0.0,7.16,66.91,Labor,16.91,33.09,1.81,,1,,6
+2018:135,Parramatta,2019,Labor,Julie Owens,Australian Labor Party,2019 federal election,final,103122,89.61,8.37,45.08,41.28,7.24,0.0,0.0,53.5,Liberal,3.5,53.5,-4.17,,1,,6
+2018:136,Paterson,2019,Labor,Meryl Swanson,Australian Labor Party,2019 federal election,final,122820,93.24,5.85,41.08,32.52,6.9,14.16,0.0,55.04,Liberal,5.04,55.04,-5.7,,1,,6
+2018:137,Reid,2019,Liberal,Fiona Martin,Liberal,2019 federal election,final,108876,91.71,6.13,37.21,48.32,8.08,0.0,0.0,53.18,Labor,3.18,46.82,-1.51,,1,,6
+2018:138,Richmond,2019,Labor,Justine Elliot,Australian Labor Party,2019 federal election,final,119332,90.82,7.44,31.71,36.86,20.32,0.0,1.56,54.08,The Nationals,4.08,54.08,0.12,,1,,8
+2018:139,Riverina,2019,Nationals,Michael McCormack,The Nationals,2019 federal election,final,113960,93.39,5.16,23.16,59.93,6.2,0.0,0.0,69.48,Labor,19.48,30.52,3.04,,1,,4
+2018:140,Robertson,2019,Liberal,Lucy Wicks,Liberal,2019 federal election,final,111142,93.17,7.24,34.1,46.86,7.91,0.0,3.03,54.24,Labor,4.24,45.76,3.1,,1,,8
+2018:141,Shortland,2019,Labor,Pat Conroy,Australian Labor Party,2019 federal election,final,114054,93.66,6.41,41.13,37.37,8.26,0.0,0.0,54.45,Liberal,4.45,54.45,-5.49,,1,,7
+2018:142,Sydney,2019,Labor,Tanya Plibersek,Australian Labor Party,2019 federal election,final,114215,86.3,3.81,49.41,26.61,18.07,0.0,0.0,68.67,Liberal,18.67,68.67,3.36,,1,,6
+2018:143,Warringah,2019,Independent,Zali Steggall,Independent,2019 federal election,final,104995,92.4,5.05,6.61,39.28,6.13,0.0,44.66,57.24,Liberal,7.24,47.88,57.24,,1,,10
+2018:144,Watson,2019,Labor,Tony Burke,Australian Labor Party,2019 federal election,final,107774,89.45,12.61,51.69,29.4,7.1,0.0,0.0,63.52,Liberal,13.52,63.52,-4.06,,1,,6
+2018:145,Wentworth,2019,Liberal,Dave Sharma,Liberal,2019 federal election,final,103498,89.4,2.99,10.95,47.44,7.53,0.0,33.01,51.31,Independent,1.31,40.15,51.31,,1,,7
+2018:146,Werriwa,2019,Labor,Anne Maree Stanley,Australian Labor Party,2019 federal election,final,117693,90.53,11.57,47.76,35.27,5.37,0.0,2.27,55.47,Liberal,5.47,55.47,-2.73,,1,,6
+2018:147,Whitlam,2019,Labor,Stephen Jones,Australian Labor Party,2019 federal election,final,118695,93.26,7.25,48.8,25.46,9.21,0.0,0.0,60.91,The Nationals,10.91,60.91,60.91,,1,,6
+2021:101,Banks,2022,Liberal,David Coleman,Liberal,2022 federal election,final,107700,91.55,6.64,35.26,46.59,8.76,2.86,0.0,53.2,Labor,3.2,46.8,-3.06,,1,,7
+2021:102,Barton,2022,Labor,Linda Burney,Australian Labor Party,2022 federal election,final,110371,89.72,7.48,50.43,26.19,12.49,4.77,0.0,65.54,Liberal,15.54,65.54,6.13,,1,,5
+2021:103,Bennelong,2022,Labor,Jerome Laxale,Australian Labor Party,2022 federal election,final,114942,92.03,5.8,37.73,42.9,11.44,1.67,0.0,50.98,Liberal,0.98,50.98,7.89,,1,,8
+2021:104,Berowra,2022,Liberal,Julian Leeser,Liberal,2022 federal election,final,106174,93.61,6.12,22.23,51.56,15.58,3.19,2.9,59.77,Labor,9.77,40.23,-5.88,,1,,10
+2021:105,Blaxland,2022,Labor,Jason Clare,Australian Labor Party,2022 federal election,final,107252,85.37,10.79,54.98,27.01,6.35,5.41,0.0,64.94,Liberal,14.94,64.94,0.22,,1,,5
+2021:106,Bradfield,2022,Liberal,Paul Fletcher,Liberal,2022 federal election,final,108540,92.43,3.6,17.48,45.05,9.27,1.62,24.01,54.23,Independent,4.23,43.45,54.23,,1,,7
+2021:107,Calare,2022,Nationals,Andrew Gee,The Nationals,2022 federal election,final,121414,92.06,3.99,15.14,47.67,4.56,8.44,20.4,59.68,Independent,9.68,34.55,59.68,,1,,6
+2021:108,Chifley,2022,Labor,Ed Husic,Australian Labor Party,2022 federal election,final,121280,87.95,8.88,52.72,28.1,5.78,6.21,1.89,63.47,Liberal,13.47,63.47,1.1,,1,,7
+2021:109,Cook,2022,Liberal,Scott Morrison,Liberal,2022 federal election,final,110221,92.83,4.4,24.99,55.53,9.9,5.1,0.0,62.44,Labor,12.44,37.56,-6.58,,1,,5
+2021:110,Cowper,2022,Nationals,Pat Conaghan,The Nationals,2022 federal election,final,129688,90.22,4.93,13.99,43.35,5.86,8.13,26.26,52.32,Independent,2.32,40.53,52.32,,1,,7
+2021:111,Cunningham,2022,Labor,Alison Byrnes,Australian Labor Party,2022 federal election,final,117169,91.48,5.14,40.11,27.17,21.65,5.13,0.0,64.7,Liberal,14.7,64.7,1.29,,1,,7
+2021:112,Dobell,2022,Labor,Emma McBride,Australian Labor Party,2022 federal election,final,118400,90.07,4.62,42.86,35.21,8.55,7.45,0.0,56.52,Liberal,6.52,56.52,5.02,,1,,7
+2021:113,Eden-Monaro,2022,Labor,Kristy McBain,Australian Labor Party,2022 federal election,final,116338,93.35,6.52,42.57,35.6,9.24,4.29,2.01,58.2,Liberal,8.2,58.2,7.35,,1,,10
+2021:114,Farrer,2022,Liberal,Sussan Ley,Liberal,2022 federal election,final,119235,91.28,7.59,18.99,53.85,9.11,6.33,3.17,66.35,Labor,16.35,33.65,-3.48,,1,,8
+2021:115,Fowler,2022,Independent,Dai Le,Independent,2022 federal election,final,108429,88.54,10.52,36.06,19.6,4.88,3.55,29.51,51.63,Labor,1.63,55.72,51.63,,1,,7
+2021:116,Gilmore,2022,Labor,Fiona Phillips,Australian Labor Party,2022 federal election,final,127603,91.59,4.42,35.97,42.82,10.22,3.99,4.23,50.17,Liberal,0.17,50.17,-2.44,,1,,7
+2021:117,Grayndler,2022,Labor,Anthony Albanese,Australian Labor Party,2022 federal election,final,109926,90.11,4.53,53.63,15.98,22.04,1.53,2.09,67.05,The Greens,17.05,78.85,0.75,,1,,8
+2021:118,Greenway,2022,Labor,Michelle Rowland,Australian Labor Party,2022 federal election,final,119876,91.38,8.22,48.29,32.77,7.05,2.7,4.86,61.53,Liberal,11.53,61.53,8.73,,1,,8
+2021:119,Hughes,2022,Liberal,Jenny Ware,Liberal,2022 federal election,final,107279,94.42,4.33,22.52,43.49,6.31,2.68,17.57,57.01,Labor,7.01,42.99,-2.84,,1,,7
+2021:120,Hume,2022,Liberal,Angus Taylor,Liberal,2022 federal election,final,121712,92.68,7.13,19.92,43.86,4.96,7.35,16.39,57.72,Labor,7.72,42.28,-5.27,,1,,9
+2021:121,Hunter,2022,Labor,Dan Repacholi,Australian Labor Party,2022 federal election,final,128370,90.85,7.63,38.54,27.42,8.88,9.99,7.48,54.03,The Nationals,4.03,54.03,1.05,,1,,9
+2021:122,Kingsford Smith,2022,Labor,Matt Thistlethwaite,Australian Labor Party,2022 federal election,final,115299,88.5,4.48,47.91,28.66,16.83,3.13,0.0,64.5,Liberal,14.5,64.5,5.69,,1,,5
+2021:123,Lindsay,2022,Liberal,Melissa McIntosh,Liberal,2022 federal election,final,124660,90.23,6.89,31.71,48.28,8.02,5.92,0.0,56.34,Labor,6.34,43.66,1.3,,1,,7
+2021:124,Lyne,2022,Nationals,David Gillespie,The Nationals,2022 federal election,final,124499,92.22,6.59,21.47,49.87,7.85,7.93,8.76,63.8,Labor,13.8,36.2,-1.37,,1,,8
+2021:125,Macarthur,2022,Labor,Mike Freelander,Australian Labor Party,2022 federal election,final,133408,89.78,7.22,45.89,32.45,7.72,7.99,0.0,58.53,Liberal,8.53,58.53,0.13,,1,,6
+2021:126,Mackellar,2022,Independent,Sophie Scamps,Independent,2022 federal election,final,111170,92.54,3.78,8.25,41.41,6.09,2.65,38.11,52.5,Liberal,2.5,41.4,52.5,,1,,7
+2021:127,Macquarie,2022,Labor,Susan Templeman,Australian Labor Party,2022 federal election,final,108054,93.05,5.07,42.98,35.88,9.55,5.19,0.0,57.77,Liberal,7.77,57.77,7.58,,1,,8
+2021:128,McMahon,2022,Labor,Chris Bowen,Australian Labor Party,2022 federal election,final,107217,88.42,10.61,47.98,31.66,5.81,5.44,0.0,59.49,Liberal,9.49,59.49,2.85,,1,,6
+2021:129,Mitchell,2022,Liberal,Alex Hawke,Liberal,2022 federal election,final,121363,93.11,4.26,25.51,56.04,11.83,3.01,0.0,60.69,Labor,10.69,39.31,-7.94,,1,,6
+2021:130,New England,2022,Nationals,Barnaby Joyce,The Nationals,2022 federal election,final,113303,91.58,6.26,18.56,55.73,7.74,4.7,10.66,66.43,Labor,16.43,33.57,-1.2,,1,,8
+2021:131,Newcastle,2022,Labor,Sharon Claydon,Australian Labor Party,2022 federal election,final,122452,91.19,5.41,44.07,24.44,20.07,4.5,0.0,67.98,Liberal,17.98,67.98,4.15,,1,,8
+2021:132,North Sydney,2022,Independent,Kylea Jane Tink,Independent,2022 federal election,final,111694,91.55,5.02,21.45,39.21,8.55,1.18,25.2,52.92,Liberal,2.92,48.74,52.92,,1,,10
+2021:133,Page,2022,Nationals,Kevin Hogan,The Nationals,2022 federal election,final,122892,91.47,6.97,18.68,49.34,8.48,5.38,13.13,60.74,Labor,10.74,39.26,1.29,,1,,10
+2021:134,Parkes,2022,Nationals,Mark Coulton,The Nationals,2022 federal election,final,109000,88.53,7.69,20.22,55.74,4.73,7.48,2.46,67.84,Labor,17.84,32.16,0.93,,1,,9
+2021:135,Parramatta,2022,Labor,Andrew Charlton,Australian Labor Party,2022 federal election,final,105465,87.73,8.93,40.66,36.55,8.96,2.39,3.54,54.57,Liberal,4.57,54.57,1.07,,1,,8
+2021:136,Paterson,2022,Labor,Meryl Swanson,Australian Labor Party,2022 federal election,final,132040,91.66,5.07,40.67,38.09,7.55,8.15,0.0,53.31,Liberal,3.31,53.31,-1.73,,1,,7
+2021:137,Reid,2022,Labor,Sally Sitou,Australian Labor Party,2022 federal election,final,115540,90.68,6.49,41.61,39.75,9.37,2.04,3.06,55.19,Liberal,5.19,55.19,8.37,,1,,8
+2021:138,Richmond,2022,Labor,Justine Elliot,Australian Labor Party,2022 federal election,final,118638,90.37,6.92,28.8,31.05,25.27,4.08,5.6,58.23,The Nationals,8.23,58.23,4.15,,1,,10
+2021:139,Riverina,2022,Nationals,Michael McCormack,The Nationals,2022 federal election,final,116029,91.75,7.32,20.47,53.23,6.43,8.15,2.74,64.85,Labor,14.85,35.15,-4.63,,1,,8
+2021:140,Robertson,2022,Labor,Gordon Reid,Australian Labor Party,2022 federal election,final,112538,91.07,6.12,37.66,40.73,10.02,3.82,0.0,52.26,Liberal,2.26,52.26,6.5,,1,,11
+2021:141,Shortland,2022,Labor,Pat Conroy,Australian Labor Party,2022 federal election,final,116245,91.85,6.06,40.02,35.09,9.88,6.38,2.55,55.82,Liberal,5.82,55.82,1.37,,1,,8
+2021:142,Sydney,2022,Labor,Tanya Plibersek,Australian Labor Party,2022 federal election,final,125419,85.01,3.28,50.82,19.66,23.01,1.83,0.0,66.69,The Greens,16.69,75.57,66.69,,1,,7
+2021:143,Warringah,2022,Independent,Zali Steggall,Independent,2022 federal election,final,105278,91.34,2.94,8.36,33.35,7.4,2.12,44.82,60.96,Liberal,10.96,48.57,3.72,,1,,7
+2021:144,Watson,2022,Labor,Tony Burke,Australian Labor Party,2022 federal election,final,108714,87.36,9.73,51.87,26.55,9.57,4.87,0.0,65.1,Liberal,15.1,65.1,1.58,,1,,5
+2021:145,Wentworth,2022,Independent,Allegra Spender,Independent,2022 federal election,final,103716,87.93,2.5,10.86,41.99,8.33,1.01,35.77,54.19,Liberal,4.19,44.08,54.19,,1,,7
+2021:146,Werriwa,2022,Labor,Anne Maree Stanley,Australian Labor Party,2022 federal election,final,126048,88.53,9.82,39.86,39.59,6.73,5.06,0.0,55.82,Liberal,5.82,55.82,0.35,,1,,6
+2021:147,Whitlam,2022,Labor,Stephen Jones,Australian Labor Party,2022 federal election,final,125393,91.69,4.9,45.01,31.93,10.77,6.9,0.0,60.07,Liberal,10.07,60.07,-0.84,,1,,6
+2024:101,Banks,2025,Labor,Zhi Soon,Australian Labor Party,2025 federal election,final,119323,92.13,10.0,36.43,39.1,11.88,3.71,2.02,52.39,Liberal,2.39,52.39,5.03,,1,,8
+2024:102,Barton,2025,Labor,Ash Ambihaipahar,Australian Labor Party,2025 federal election,final,120761,91.26,9.31,47.12,24.17,15.89,5.58,0.0,66.0,Liberal,16.0,66.0,4.01,,1,,6
+2024:103,Bennelong,2025,Labor,Jerome Laxale,Australian Labor Party,2025 federal election,final,125953,92.9,6.15,45.35,35.07,11.78,2.31,0.0,59.26,Liberal,9.26,59.26,9.3,,1,,8
+2024:104,Berowra,2025,Liberal,Julian Leeser,Liberal,2025 federal election,final,130869,94.34,6.39,27.01,41.72,11.92,4.07,12.44,51.63,Labor,1.63,48.37,-5.93,,1,,8
+2024:105,Blaxland,2025,Labor,Jason Clare,Australian Labor Party,2025 federal election,final,116715,85.43,12.86,46.04,19.59,7.89,3.55,18.76,71.9,Liberal,21.9,71.9,8.86,,1,,7
+2024:106,Bradfield,2025,Independent,Nicolette Boele,Independent,2025 federal election,final,126860,93.69,5.6,20.29,38.03,6.73,1.54,31.14,50.01,Liberal,0.01,45.05,3.41,,1,,8
+2024:107,Calare,2025,Independent,Andrew Gee,Independent,2025 federal election,final,124664,92.68,8.02,10.43,29.71,3.53,7.72,39.46,56.78,The Nationals,6.78,37.74,56.78,,1,,10
+2024:108,Chifley,2025,Labor,Ed Husic,Australian Labor Party,2025 federal election,final,116648,88.67,13.55,52.65,19.7,9.76,5.97,1.7,69.83,Liberal,19.83,69.83,6.18,,1,,8
+2024:109,Cook,2025,Liberal,Simon Kennedy,Liberal,2025 federal election,final,118855,93.73,4.53,31.47,48.06,9.94,4.36,0.0,57.19,Labor,7.19,42.81,-4.43,,1,,6
+2024:110,Cowper,2025,Nationals,Pat Conaghan,The Nationals,2025 federal election,final,131639,90.85,9.92,11.8,37.9,4.23,6.36,30.17,52.54,Independent,2.54,40.92,0.14,,1,,11
+2024:111,Cunningham,2025,Labor,Alison Byrnes,Australian Labor Party,2025 federal election,final,132139,92.37,5.4,44.69,23.22,20.42,7.59,0.0,67.52,Liberal,17.52,67.52,2.45,,1,,6
+2024:112,Dobell,2025,Labor,Emma McBride,Australian Labor Party,2025 federal election,final,122541,91.49,7.74,42.8,27.8,10.29,8.74,0.0,59.43,Liberal,9.43,59.43,2.87,,1,,8
+2024:113,Eden-Monaro,2025,Labor,Kristy McBain,Australian Labor Party,2025 federal election,final,121376,93.84,5.98,43.04,31.88,10.03,6.96,3.92,57.21,Liberal,7.21,57.21,1.13,,1,,8
+2024:114,Farrer,2025,Liberal,Sussan Ley,Liberal,2025 federal election,final,123752,91.55,9.03,15.09,43.41,4.93,6.6,19.96,56.19,Independent,6.19,37.11,56.19,,1,,9
+2024:115,Fowler,2025,Independent,Dai Le,Independent,2025 federal election,final,119951,90.05,13.96,37.56,12.27,6.77,4.13,33.47,52.68,Labor,2.68,68.19,0.88,,1,,7
+2024:116,Gilmore,2025,Labor,Fiona Phillips,Australian Labor Party,2025 federal election,final,128995,92.47,6.9,38.13,34.44,7.14,5.0,7.54,55.13,Liberal,5.13,55.13,4.96,,1,,8
+2024:117,Grayndler,2025,Labor,Anthony Albanese,Australian Labor Party,2025 federal election,final,125552,92.11,4.12,53.54,14.31,25.11,3.16,2.31,66.86,The Greens,16.86,80.18,2.89,,1,,6
+2024:118,Greenway,2025,Labor,Michelle Rowland,Australian Labor Party,2025 federal election,final,118906,92.89,6.97,50.41,27.47,10.72,4.57,2.64,63.76,Liberal,13.76,63.76,5.82,,1,,7
+2024:119,Hughes,2025,Labor,David Moncrieff,Australian Labor Party,2025 federal election,final,114887,93.57,8.56,39.0,36.45,11.42,5.34,0.0,53.06,Liberal,3.06,53.06,6.52,,1,,8
+2024:120,Hume,2025,Liberal,Angus Taylor,Liberal,2025 federal election,final,117449,92.97,8.91,27.22,43.85,8.5,8.01,4.46,58.06,Labor,8.06,41.94,1.19,,1,,8
+2024:121,Hunter,2025,Labor,Dan Repacholi,Australian Labor Party,2025 federal election,final,132184,91.88,8.05,43.5,18.17,7.42,16.13,0.0,59.04,Pauline Hanson's One Nation,9.04,59.48,59.04,,1,,9
+2024:122,Kingsford Smith,2025,Labor,Matt Thistlethwaite,Australian Labor Party,2025 federal election,final,117399,89.66,5.82,50.79,26.15,13.56,5.92,3.59,67.19,Liberal,17.19,67.19,3.88,,1,,5
+2024:123,Lindsay,2025,Liberal,Melissa McIntosh,Liberal,2025 federal election,final,121306,90.82,10.91,32.1,39.74,9.59,6.86,1.12,52.78,Labor,2.78,47.22,-3.33,,1,,10
+2024:124,Lyne,2025,Nationals,Alison Penfold,The Nationals,2025 federal election,final,129584,92.86,9.12,19.81,36.24,6.38,8.39,15.49,59.78,Labor,9.78,40.22,-4.02,,1,,10
+2024:125,Macarthur,2025,Labor,Mike Freelander,Australian Labor Party,2025 federal election,final,115008,90.19,9.82,48.2,23.09,12.84,7.84,0.0,65.61,Liberal,15.61,65.61,5.85,,1,,7
+2024:126,Mackellar,2025,Independent,Sophie Scamps,Independent,2025 federal election,final,129339,93.35,7.37,12.07,35.45,6.13,2.53,40.66,55.66,Liberal,5.66,46.34,3.89,,1,,9
+2024:127,Macquarie,2025,Labor,Susan Templeman,Australian Labor Party,2025 federal election,final,121939,93.87,4.16,42.64,31.58,12.46,8.74,0.0,57.71,Liberal,7.71,57.71,1.38,,1,,6
+2024:128,McMahon,2025,Labor,Chris Bowen,Australian Labor Party,2025 federal election,final,120536,90.77,10.58,45.52,26.8,9.12,8.73,9.83,59.02,Liberal,9.02,59.02,-1.46,,1,,5
+2024:129,Mitchell,2025,Liberal,Alex Hawke,Liberal,2025 federal election,final,122997,94.07,5.32,33.22,46.33,13.73,4.27,0.0,53.81,Labor,3.81,46.19,-6.68,,1,,5
+2024:130,New England,2025,Nationals,Barnaby Joyce,The Nationals,2025 federal election,final,131238,91.56,4.84,20.32,52.22,7.89,9.96,3.71,67.06,Labor,17.06,32.94,1.85,,1,,7
+2024:131,Newcastle,2025,Labor,Sharon Claydon,Australian Labor Party,2025 federal election,final,126226,92.22,7.0,45.31,19.06,22.22,5.35,0.0,65.8,The Greens,15.8,70.79,65.8,,1,,8
+2024:132,Page,2025,Nationals,Kevin Hogan,The Nationals,2025 federal election,final,129373,91.78,9.39,22.04,44.66,15.12,5.7,3.43,59.29,Labor,9.29,40.71,-1.36,,1,,11
+2024:133,Parkes,2025,Nationals,Jamie Chaffey,The Nationals,2025 federal election,final,130841,89.22,10.15,19.67,39.96,6.11,13.65,2.48,62.97,Labor,12.97,37.03,-5.18,,1,,10
+2024:134,Parramatta,2025,Labor,Andrew Charlton,Australian Labor Party,2025 federal election,final,117501,90.85,8.95,47.77,30.72,12.11,2.73,2.59,62.55,Liberal,12.55,62.55,8.83,,1,,8
+2024:135,Paterson,2025,Labor,Meryl Swanson,Australian Labor Party,2025 federal election,final,127926,92.76,8.39,37.06,27.23,7.56,7.59,12.09,56.89,Liberal,6.89,56.89,4.29,,1,,10
+2024:136,Reid,2025,Labor,Sally Sitou,Australian Labor Party,2025 federal election,final,117810,91.37,5.97,48.57,31.72,11.54,2.32,3.06,62.01,Liberal,12.01,62.01,6.82,,1,,7
+2024:137,Richmond,2025,Labor,Justine Elliot,Australian Labor Party,2025 federal election,final,126814,89.54,7.57,30.4,24.58,26.47,5.44,2.6,60.0,The Nationals,10.0,60.0,1.77,,1,,10
+2024:138,Riverina,2025,Nationals,Michael McCormack,The Nationals,2025 federal election,final,128537,92.8,11.27,18.43,40.32,4.5,9.85,16.55,62.62,Labor,12.62,37.38,2.91,,1,,13
+2024:139,Robertson,2025,Labor,Gordon Reid,Australian Labor Party,2025 federal election,final,114922,92.53,4.59,44.76,30.39,8.99,6.93,3.33,59.37,Liberal,9.37,59.37,7.14,,1,,7
+2024:140,Shortland,2025,Labor,Pat Conroy,Australian Labor Party,2025 federal election,final,122971,93.39,5.86,44.61,26.21,11.34,9.08,4.44,61.51,Liberal,11.51,61.51,5.51,,1,,7
+2024:141,Sydney,2025,Labor,Tanya Plibersek,Australian Labor Party,2025 federal election,final,127445,87.42,3.73,55.15,17.59,21.6,3.45,0.0,70.95,The Greens,20.95,78.08,4.73,,1,,5
+2024:142,Warringah,2025,Independent,Zali Steggall,Independent,2025 federal election,final,130761,92.09,4.58,14.57,31.72,8.75,1.72,40.7,61.2,Liberal,11.2,54.51,0.67,,1,,8
+2024:143,Watson,2025,Labor,Tony Burke,Australian Labor Party,2025 federal election,final,116432,85.73,17.01,48.0,15.19,8.93,3.23,16.01,66.52,Independent,16.52,72.86,66.52,,1,,9
+2024:144,Wentworth,2025,Independent,Allegra Spender,Independent,2025 federal election,final,127463,89.07,2.74,13.38,36.36,10.18,2.38,37.7,58.34,Liberal,8.34,50.56,8.92,,1,,6
+2024:145,Werriwa,2025,Labor,Anne Maree Stanley,Australian Labor Party,2025 federal election,final,117790,89.9,17.26,40.84,30.82,11.12,3.99,2.55,56.77,Liberal,6.77,56.77,1.43,,1,,9
+2024:146,Whitlam,2025,Labor,Carol Berry,Australian Labor Party,2025 federal election,final,130093,93.18,9.82,38.63,28.27,12.4,7.66,8.56,56.25,Liberal,6.25,56.25,-2.06,,1,,10

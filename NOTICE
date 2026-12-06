@@ -1,0 +1,15 @@
+NSW seats, federal and state, 2010 to 2025. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Results: © Commonwealth of Australia (Australian Electoral Commission), results.aec.gov.au, CC BY 4.0; © State of New South Wales through the NSW Electoral Commission, CC BY 4.0 (changes made). Members’ names: Parliament of Australia, Parliamentary Handbook; Parliament of New South Wales. Boundaries: Australian Bureau of Statistics, ASGS Commonwealth and State Electoral Divisions, CC BY 4.0 (2011 to 2018 sets CC BY 2.5 AU); simplified and converted by Plotlay. Map: Plotlay’s own base map from OpenStreetMap data (ODbL).
+  The derived tables are shared under the Creative Commons Attribution 4.0 International licence (LICENSE-DATA). Please keep the publishers' credits above and
+  add "tables by Plotlay (getplotlay.com)".
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com)" and the data
+  credits above. Base maps: OpenStreetMap contributors (ODbL), tiles Protomaps.
+
+CODE (scripts/, common/)
+  MIT licence (LICENSE).
+
+This is independent work using open data, not endorsed by any of the publishers named above.
